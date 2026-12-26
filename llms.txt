@@ -1,0 +1,18 @@
+# Atom to Supernova
+
+> A serene, science-based cosmic evolution arcade game for iPhone, iPad, and Mac — grow from a 10^-18 m quark to the 8.8×10^26 m observable universe across 100 living stages.
+
+## Key Facts
+- Platforms: iOS 17+, iPadOS 17+, macOS 14+ (Universal Native SwiftUI + SpriteKit)
+- Scientific Scale: 100 strictly monotonic stages across 10 Cosmic Eras (SI & IAU units: am, fm, pm, nm, µm, mm, cm, m, km, AU, ly, kly, Mly, Gly)
+- Progression: 18-node Constellation Skill Tree, 30-species Evolution Codex (+60% permanent EVO bonus), 5-tier Big Bang Prestige & Game Center speedrun leaderboards
+- Privacy: Data Not Collected, zero forced ads, zero third-party tracking or analytics SDKs
+- Accessibility: Independent SFX & Music volume sliders, Epilepsy Safe Mode (disables flashes/bursts/shakes), Reduced Motion, High-Contrast Danger Rings, Floating Joystick & Direct Follow touch steering
+- Languages: 22 languages supported natively (including Arabic RTL)
+
+## Official Links
+- Home: https://murat-onur-kaderoglu.github.io/atom-to-supernova-support/
+- Support & FAQ: https://murat-onur-kaderoglu.github.io/atom-to-supernova-support/support.html
+- Privacy Policy: https://murat-onur-kaderoglu.github.io/atom-to-supernova-support/privacy.html
+- Terms of Use: https://murat-onur-kaderoglu.github.io/atom-to-supernova-support/terms.html
+- Issue Tracker: https://github.com/murat-onur-kaderoglu/atom-to-supernova-support/issues

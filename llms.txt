@@ -5,9 +5,11 @@
 ## Key Facts
 - Platforms: iOS 17+, iPadOS 17+, macOS 14+ (Universal Native SwiftUI + SpriteKit)
 - Scientific Scale: 100 strictly monotonic stages across 10 Cosmic Eras (SI & IAU units: am, fm, pm, nm, µm, mm, cm, m, km, AU, ly, kly, Mly, Gly)
-- Progression: 18-node Constellation Skill Tree, 30-species Evolution Codex (+60% permanent EVO bonus), 5-tier Big Bang Prestige & Game Center speedrun leaderboards
+- Progression: Every run starts at Stage 1 with a 23-node, 13-tier Constellation Skill Tree (57 upgrades, max Lv.3 per skill), 30-species Evolution Codex (+60% permanent EVO bonus), 5-tier Big Bang Prestige & Game Center speedrun leaderboards
+- Audio: Calm slow-tempo ambient relaxation soundtrack paired with warm, ear-fatigue-free CC0 studio sound effects (polyphony-limited with independent 0%–100% sliders)
 - Privacy: Data Not Collected, zero forced ads, zero third-party tracking or analytics SDKs
 - Accessibility: Independent SFX & Music volume sliders, Epilepsy Safe Mode (disables flashes/bursts/shakes), Reduced Motion, High-Contrast Danger Rings, Floating Joystick & Direct Follow touch steering
+- Nicknames: Clean 2–20 character display nicknames with automatic iCloud sync; global Game Center leaderboards use Apple's moderated gamer tag
 - Languages: 22 languages supported natively (including Arabic RTL)
 
 ## Official Links
